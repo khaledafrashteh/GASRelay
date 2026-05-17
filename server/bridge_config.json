@@ -1,0 +1,9 @@
+{
+  "bind_addr": "0.0.0.0:10001",
+  "xray_ws_addr": "127.0.0.1:10000",
+  "xray_ws_path": "/ws",
+  "secret_key": "YOUR_SECRET_KEY_HERE",
+  "session_timeout_sec": 300,
+  "buffer_size": 524288,
+  "poll_timeout_sec": 25
+}

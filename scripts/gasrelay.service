@@ -1,0 +1,15 @@
+[Unit]
+Description=GASRelay Bridge Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/gasrelay
+ExecStart=/opt/gasrelay/gasrelay-bridge /opt/gasrelay/bridge_config.json
+Restart=always
+RestartSec=3
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
